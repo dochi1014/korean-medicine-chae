@@ -1,0 +1,112 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@layer base {
+  :root {
+    /* 자연 친화적인 라이트 테마 팔레트 (세이지 그린 + 따뜻한 아이보리) */
+    --background: 120 25% 97%; /* 약간 초록기가 도는 아주 연한 아이보리 */
+    --foreground: 140 15% 16%; /* 차분한 짙은 그린/브라운 톤 텍스트 */
+    --card: 120 20% 95%; /* 카드 배경 - 옅은 세이지 */
+    --card-foreground: 140 15% 16%;
+    --popover: 120 25% 98%;
+    --popover-foreground: 140 15% 16%;
+
+    --primary: 140 30% 22%; /* 진한 포레스트 그린 */
+    --primary-foreground: 120 25% 97%;
+
+    --secondary: 110 25% 92%; /* 밝은 세이지/민트 */
+    --secondary-foreground: 140 20% 18%;
+
+    --muted: 110 20% 90%; /* 옅은 잎사귀 색 */
+    --muted-foreground: 140 10% 40%;
+
+    --accent: 135 35% 40%; /* 버튼/포인트용 자연 녹색 */
+    --accent-foreground: 120 30% 98%;
+
+    --destructive: 0 75% 58%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 110 15% 84%; /* 연한 그린 톤 보더 */
+    --input: 110 15% 84%;
+    --ring: 135 35% 40%;
+
+    /* 차트 색상도 자연 계열로 조정 */
+    --chart-1: 135 40% 42%; /* 진한 녹색 */
+    --chart-2: 110 35% 55%; /* 라임/세이지 */
+    --chart-3: 30 50% 50%; /* 따뜻한 토닝 브라운 */
+    --chart-4: 160 35% 60%; /* 청록빛 그린 */
+    --chart-5: 45 70% 55%; /* 햇빛 느낌 옐로우 */
+    --radius: 0.375rem;
+    --sidebar-background: 120 20% 96%;
+    --sidebar-foreground: 140 15% 20%;
+    --sidebar-primary: 140 30% 22%;
+    --sidebar-primary-foreground: 120 25% 97%;
+    --sidebar-accent: 110 25% 92%;
+    --sidebar-accent-foreground: 140 20% 18%;
+    --sidebar-border: 110 15% 84%;
+    --sidebar-ring: 135 35% 40%;
+  }
+  .dark {
+    /* 자연 친화적인 다크 테마 팔레트 (깊은 포레스트 그린) */
+    --background: 140 20% 7%;
+    --foreground: 120 20% 94%;
+    --card: 140 18% 11%;
+    --card-foreground: 120 20% 94%;
+    --popover: 140 20% 8%;
+    --popover-foreground: 120 20% 94%;
+
+    --primary: 135 40% 60%; /* 다크 모드에서 조금 더 밝은 그린 */
+    --primary-foreground: 140 25% 8%;
+
+    --secondary: 140 15% 16%;
+    --secondary-foreground: 120 20% 92%;
+
+    --muted: 140 15% 16%;
+    --muted-foreground: 120 10% 65%;
+
+    --accent: 135 45% 52%;
+    --accent-foreground: 140 25% 6%;
+
+    --destructive: 0 62.8% 35.6%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 140 15% 20%;
+    --input: 140 15% 20%;
+    --ring: 135 45% 52%;
+
+    --chart-1: 135 45% 52%;
+    --chart-2: 110 35% 55%;
+    --chart-3: 30 45% 45%;
+    --chart-4: 160 35% 60%;
+    --chart-5: 45 70% 55%;
+
+    --sidebar-background: 140 25% 6%;
+    --sidebar-foreground: 120 20% 92%;
+    --sidebar-primary: 135 45% 52%;
+    --sidebar-primary-foreground: 140 25% 6%;
+    --sidebar-accent: 140 15% 16%;
+    --sidebar-accent-foreground: 120 20% 92%;
+    --sidebar-border: 140 15% 20%;
+    --sidebar-ring: 135 45% 52%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
